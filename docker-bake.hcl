@@ -2,42 +2,6 @@ variable "PUSH" {
   default = false
 }
 
-# 26/alpine
-target "26-alpine" {
-  context    = "./26/alpine"
-  dockerfile = "Dockerfile"
-  platforms  = ["linux/amd64", "linux/arm64/v8"]
-  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26-alpine", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15.0-alpine", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:26.15-alpine", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lts-alpine", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:lithium-alpine", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:current-alpine", "docker.io/hazmi35/node:latest", "docker.io/hazmi35/node:latest-alpine", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26-alpine", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15.0-alpine", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:26.15-alpine", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lts-alpine", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:lithium-alpine", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:current-alpine", "ghcr.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:latest-alpine"]
-  push       = PUSH
-}
-
-# 26/debian
-target "26-debian" {
-  context    = "./26/debian"
-  dockerfile = "Dockerfile"
-  platforms  = ["linux/amd64", "linux/arm64/v8", "linux/ppc64le", "linux/s390x"]
-  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:latest"]
-  push       = PUSH
-}
-
-# 26/dev/alpine
-target "26-dev-alpine" {
-  context    = "./26/dev/alpine"
-  dockerfile = "Dockerfile"
-  platforms  = ["linux/amd64", "linux/arm64/v8"]
-  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26-dev-alpine", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15.0-dev-alpine", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:26.15-dev-alpine", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lts-dev-alpine", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:lithium-dev-alpine", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:current-dev-alpine", "docker.io/hazmi35/node:latest", "docker.io/hazmi35/node:latest-dev-alpine", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26-dev-alpine", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15.0-dev-alpine", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:26.15-dev-alpine", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lts-dev-alpine", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:lithium-dev-alpine", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:current-dev-alpine", "ghcr.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:latest-dev-alpine"]
-  push       = PUSH
-}
-
-# 26/dev/debian
-target "26-dev-debian" {
-  context    = "./26/dev/debian"
-  dockerfile = "Dockerfile"
-  platforms  = ["linux/amd64", "linux/arm64/v8", "linux/ppc64le", "linux/s390x"]
-  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26-dev", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15.0-dev", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:26.15-dev", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lts-dev", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:lithium-dev", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:current-dev", "docker.io/hazmi35/node:latest", "docker.io/hazmi35/node:latest-dev", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26-dev", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15.0-dev", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:26.15-dev", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lts-dev", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:lithium-dev", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:current-dev", "ghcr.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:latest-dev"]
-  push       = PUSH
-}
-
 # 22/alpine
 target "22-alpine" {
   context    = "./22/alpine"
@@ -71,6 +35,42 @@ target "22-dev-debian" {
   dockerfile = "Dockerfile"
   platforms  = ["linux/amd64", "linux/arm64/v8", "linux/arm/v7", "linux/ppc64le"]
   tags       = ["docker.io/hazmi35/node:22", "docker.io/hazmi35/node:22-dev", "docker.io/hazmi35/node:22.24.0", "docker.io/hazmi35/node:22.24.0-dev", "docker.io/hazmi35/node:22.24", "docker.io/hazmi35/node:22.24-dev", "docker.io/hazmi35/node:jod", "docker.io/hazmi35/node:jod-dev", "ghcr.io/hazmi35/node:22", "ghcr.io/hazmi35/node:22-dev", "ghcr.io/hazmi35/node:22.24.0", "ghcr.io/hazmi35/node:22.24.0-dev", "ghcr.io/hazmi35/node:22.24", "ghcr.io/hazmi35/node:22.24-dev", "ghcr.io/hazmi35/node:jod", "ghcr.io/hazmi35/node:jod-dev"]
+  push       = PUSH
+}
+
+# 26/alpine
+target "26-alpine" {
+  context    = "./26/alpine"
+  dockerfile = "Dockerfile"
+  platforms  = ["linux/amd64", "linux/arm64/v8"]
+  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26-alpine", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15.0-alpine", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:26.15-alpine", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lts-alpine", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:lithium-alpine", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:current-alpine", "docker.io/hazmi35/node:latest", "docker.io/hazmi35/node:latest-alpine", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26-alpine", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15.0-alpine", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:26.15-alpine", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lts-alpine", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:lithium-alpine", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:current-alpine", "ghcr.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:latest-alpine"]
+  push       = PUSH
+}
+
+# 26/debian
+target "26-debian" {
+  context    = "./26/debian"
+  dockerfile = "Dockerfile"
+  platforms  = ["linux/amd64", "linux/arm64/v8", "linux/ppc64le", "linux/s390x"]
+  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:latest"]
+  push       = PUSH
+}
+
+# 26/dev/alpine
+target "26-dev-alpine" {
+  context    = "./26/dev/alpine"
+  dockerfile = "Dockerfile"
+  platforms  = ["linux/amd64", "linux/arm64/v8"]
+  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26-dev-alpine", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15.0-dev-alpine", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:26.15-dev-alpine", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lts-dev-alpine", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:lithium-dev-alpine", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:current-dev-alpine", "docker.io/hazmi35/node:latest", "docker.io/hazmi35/node:latest-dev-alpine", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26-dev-alpine", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15.0-dev-alpine", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:26.15-dev-alpine", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lts-dev-alpine", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:lithium-dev-alpine", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:current-dev-alpine", "ghcr.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:latest-dev-alpine"]
+  push       = PUSH
+}
+
+# 26/dev/debian
+target "26-dev-debian" {
+  context    = "./26/dev/debian"
+  dockerfile = "Dockerfile"
+  platforms  = ["linux/amd64", "linux/arm64/v8", "linux/ppc64le", "linux/s390x"]
+  tags       = ["docker.io/hazmi35/node:26", "docker.io/hazmi35/node:26-dev", "docker.io/hazmi35/node:26.15.0", "docker.io/hazmi35/node:26.15.0-dev", "docker.io/hazmi35/node:26.15", "docker.io/hazmi35/node:26.15-dev", "docker.io/hazmi35/node:lts", "docker.io/hazmi35/node:lts-dev", "docker.io/hazmi35/node:lithium", "docker.io/hazmi35/node:lithium-dev", "docker.io/hazmi35/node:current", "docker.io/hazmi35/node:current-dev", "docker.io/hazmi35/node:latest", "docker.io/hazmi35/node:latest-dev", "ghcr.io/hazmi35/node:26", "ghcr.io/hazmi35/node:26-dev", "ghcr.io/hazmi35/node:26.15.0", "ghcr.io/hazmi35/node:26.15.0-dev", "ghcr.io/hazmi35/node:26.15", "ghcr.io/hazmi35/node:26.15-dev", "ghcr.io/hazmi35/node:lts", "ghcr.io/hazmi35/node:lts-dev", "ghcr.io/hazmi35/node:lithium", "ghcr.io/hazmi35/node:lithium-dev", "ghcr.io/hazmi35/node:current", "ghcr.io/hazmi35/node:current-dev", "ghcr.io/hazmi35/node:latest", "ghcr.io/hazmi35/node:latest-dev"]
   push       = PUSH
 }
 
@@ -125,5 +125,5 @@ group "node-26" {
 
 # All targets
 group "all" {
-  targets = ["26-alpine", "26-debian", "26-dev-alpine", "26-dev-debian", "22-alpine", "22-debian", "22-dev-alpine", "22-dev-debian", "24-alpine", "24-debian", "24-dev-alpine", "24-dev-debian"]
+  targets = ["22-alpine", "22-debian", "22-dev-alpine", "22-dev-debian", "26-alpine", "26-debian", "26-dev-alpine", "26-dev-debian", "24-alpine", "24-debian", "24-dev-alpine", "24-dev-debian"]
 }
